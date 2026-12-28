@@ -1,6 +1,6 @@
 # YABAI INC.
 
-Combining usability and function to make the best tools ever.
+Combining usability and functionality to make the best tools ever.
 
 ## Projects
 
